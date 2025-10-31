@@ -1,0 +1,2 @@
+Kunde: Lars Hansen, Pizzaer: [1. Margherita], Tid: 18:30
+Kunde: Bjarke, Pizzaer: [15. Pollo], Tid: 18:30
